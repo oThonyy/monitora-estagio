@@ -2,10 +2,10 @@
 
 ## integrantes
 
-Guilherme Ribeiro;
-Anthony Siqueira de Oliveira;
-Mayner Mákalas Martins Paulino;
-Wallace Araújo Rosendo da Silva.
+- Guilherme Ribeiro;
+- Anthony Siqueira de Oliveira;
+- Mayner Mákalas Martins Paulino;
+- Wallace Araújo Rosendo da Silva.
 
 É necessário ter JDK 21, com `JAVA_HOME` configurado, e Docker com Compose instalado e iniciado. No Windows, utilize o Docker Desktop com containers Linux, recomendo usar WSL.
 
